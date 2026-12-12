@@ -1,0 +1,6 @@
+a=float(input())
+b=float(input())
+x=complex(a,b)
+print(x)
+print(x.real)
+print(x.imag)
